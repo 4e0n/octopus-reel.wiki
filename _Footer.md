@@ -4,6 +4,7 @@ Welcome to octopus-reel wiki page. In short time, you'll find here detailed info
 <div align="center">
 <img src="http://icon.unrlabs.org/projects/octopus-reel/images/reel-scheme.png" width="400">
 </div>
+
 Some footage I've taken baaack around 2008 are as follows. The first video demonstrates the general online environment during EEG/ERP recording of a lateral hearing task, and the second one is a brain surface modeling from MRI anatomical data via a parametric deformable model.
 
 <div align="center">
