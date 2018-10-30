@@ -4,7 +4,11 @@ Welcome to octopus-reel wiki page. In short time, you'll find here detailed info
 ![ReEL-Scheme](http://icon.unrlabs.org/projects/octopus-reel/images/reel-scheme.png)
 
 Some footage I've taken baaack around 2008 are as follows.
+
 General online usage during EEG/ERP recording:
+
 [![Octopus-EEG-ERP-Env](https://img.youtube.com/vi/mkJXQCiudxI/0.jpg)](https://www.youtube.com/watch?v=mkJXQCiudxI "Octopus-EEG-ERP-Env")
+
 Modeling of cranial "shells" from MRI space, to incorporate into BEM-forward model (using a parametric deformable icosahedral surface):
+
 [![Octopus-deformable-model](https://img.youtube.com/vi/sybEm4SDODQ/0.jpg)](https://www.youtube.com/watch?v=msybEm4SDODQ "Octopus-EEG-ERP-Env")
