@@ -16,5 +16,5 @@ Modeling of cranial "shells" from MRI space, to incorporate into BEM-forward mod
 
 
 <div align="center">
-  <a href="https://www.youtube.com/watch?v=sybEm4SDODQ"><img src="https://img.youtube.com/vi/sybEm4SDODQ/0.jpg" alt="Octopus-deformable-model"></a>
+  <a href="https://www.youtube.com/watch?v=sybEm4SDODQ"><img src="https://img.youtube.com/vi/sybEm4SDODQ/0.jpg" alt="Octopus-deformable-model" width="100"></a>
 </div>
