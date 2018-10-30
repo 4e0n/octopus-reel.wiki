@@ -4,17 +4,11 @@ Welcome to octopus-reel wiki page. In short time, you'll find here detailed info
 
 <img src="http://icon.unrlabs.org/projects/octopus-reel/images/reel-scheme.png" width="200">
 
-Some footage I've taken baaack around 2008 are as follows.
-
-General online usage during EEG/ERP recording:
-
-[![Octopus-EEG-ERP-Env](https://img.youtube.com/vi/mkJXQCiudxI/0.jpg)](https://www.youtube.com/watch?v=mkJXQCiudxI "Octopus-EEG-ERP-Env")
-
-Modeling of cranial "shells" from MRI space, to incorporate into BEM-forward model (using a parametric deformable icosahedral surface):
-
-[![Octopus-deformable-model](https://img.youtube.com/vi/sybEm4SDODQ/0.jpg)](https://www.youtube.com/watch?v=sybEm4SDODQ "Octopus-deformable-model")
-
+Some footage I've taken baaack around 2008 are as follows. The first video demonstrates the general online environment during EEG/ERP recording of a lateral hearing task, and the second one is a brain surface modeling from MRI anatomical data via a parametric deformable model.
 
 <div align="center">
-  <a href="https://www.youtube.com/watch?v=sybEm4SDODQ"><img src="https://img.youtube.com/vi/sybEm4SDODQ/0.jpg" alt="Octopus-deformable-model" width="100"></a>
+<a href="https://www.youtube.com/watch?v=mkJXQCiudxI"><img src="https://img.youtube.com/vi/mkJXQCiudxI/0.jpg" alt="Octopus-EEG-ERP-Env" width="200"></a>
+</div>
+<div align="center">
+<a href="https://www.youtube.com/watch?v=sybEm4SDODQ"><img src="https://img.youtube.com/vi/sybEm4SDODQ/0.jpg" alt="Octopus-deformable-model" width="200"></a>
 </div>
