@@ -6,9 +6,8 @@ Welcome to octopus-reel wiki page. In short time, you'll find here detailed info
 
 Some footage I've taken baaack around 2008 are as follows. The first video demonstrates the general online environment during EEG/ERP recording of a lateral hearing task, and the second one is a brain surface modeling from MRI anatomical data via a parametric deformable model.
 
-<div align="center">
+
 <a href="https://www.youtube.com/watch?v=mkJXQCiudxI"><img src="https://img.youtube.com/vi/mkJXQCiudxI/0.jpg" alt="Octopus-EEG-ERP-Env" width="200"></a>
-</div>
-<div align="center">
+
+
 <a href="https://www.youtube.com/watch?v=sybEm4SDODQ"><img src="https://img.youtube.com/vi/sybEm4SDODQ/0.jpg" alt="Octopus-deformable-model" width="200"></a>
-</div>
