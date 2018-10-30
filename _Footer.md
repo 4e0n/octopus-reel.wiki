@@ -11,4 +11,4 @@ General online usage during EEG/ERP recording:
 
 Modeling of cranial "shells" from MRI space, to incorporate into BEM-forward model (using a parametric deformable icosahedral surface):
 
-[![Octopus-deformable-model](https://img.youtube.com/vi/sybEm4SDODQ/0.jpg)](https://www.youtube.com/watch?v=sybEm4SDODQ "Octopus-EEG-ERP-Env")
+[![Octopus-deformable-model](https://img.youtube.com/vi/sybEm4SDODQ/0.jpg)](https://www.youtube.com/watch?v=sybEm4SDODQ "Octopus-deformable-model")
